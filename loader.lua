@@ -7,7 +7,7 @@
 -- 3. Dans l'executor, colle simplement :
 --   loadstring(game:HttpGet("https://raw.githubusercontent.com/TON_COMPTE/TON_DEPOT/main/loader.lua"))()
 
-local URL = "https://raw.githubusercontent.com/TON_COMPTE/TON_DEPOT/main/DarkNight.lua"
+local URL = "https://raw.githubusercontent.com/N1ghtm4r30/DarkNight/main/DarkNight.lua"
 
 local ok, source = pcall(function()
     return game:HttpGet(URL)
